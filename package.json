@@ -24,10 +24,10 @@
     "@octokit/rest": "^22.0.1",
     "@react-email/render": "^2.3.1",
     "@tailwindcss/postcss": "^4.3.5",
-    "@tanstack/react-query": "^5.108.3",
-    "@upstash/redis": "^1.41.0",
+    "@tanstack/react-query": "^5.108.4",
+    "@upstash/redis": "^1.41.1",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.1.0",
+    "@vercel/speed-insights": "^2.1.1",
     "clsx": "^2.1.1",
     "critters": "^0.0.25",
     "framer-motion": "^14.14.0",
@@ -41,7 +41,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remark-gfm": "^4.0.1",
-    "resend": "^6.39.0",
+    "resend": "^6.41.0",
     "server-only": "^0.0.1",
     "sonner": "^2.0.8",
     "tailwind-merge": "^3.7.1",
@@ -50,14 +50,14 @@
   },
   "devDependencies": {
     "@next/bundle-analyzer": "16.4.6",
-    "@types/node": "^26.6.6",
-    "@types/react": "19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "compression-webpack-plugin": "^12.0.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-config-next": "16.4.6",
-    "knip": "^6.48.0",
-    "postcss": "^8.5.33",
+    "knip": "^6.49.0",
+    "postcss": "^8.5.34",
     "postcss-load-config": "^6.0.1",
     "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
@@ -65,7 +65,7 @@
     "typescript": "^7.0.2"
   },
   "overrides": {
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0"
   }
 }
